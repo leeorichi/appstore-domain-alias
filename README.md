@@ -1,3 +1,3 @@
-# AppStore domain alias
+# Parallel AppStore website
 
-Static alias for havanlong.cv. Redirects browser visitors to the primary https://leeorichi.cv/ website, preserving path, query and fragment when JavaScript is enabled. This repository contains no APKs, credentials or private application source. GitHub Pages serves this tiny prebuilt site; no application build is required.
+Serves the same prebuilt AppStore web UI at https://havanlong.cv/ without redirecting visitors to leeorichi.cv. Source and release binaries are maintained in `leeorichi/app-store`. The website is built locally, then the lightweight `site/` snapshot is committed here. GitHub Actions only uploads/deploys static files; it does not compile the site or APKs. Both domains read live Archive data from the same GitHub index.
